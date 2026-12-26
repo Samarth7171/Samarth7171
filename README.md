@@ -37,7 +37,7 @@
 
 <p align="center"><sub>X-by-Wire repository is currently private. Rocket instrumentation and Project Drishti are in development.</sub></p>
 
-<h2 align="center">Toolbox</h2>
+<p align="center"><img src="assets/toolbox-heading-animated.svg" width="300" alt="Toolbox" /></p>
 
 <p align="center"><img src="assets/toolbox-v6.svg" width="100%" alt="Animated engineering toolbox" /></p>
 
@@ -52,6 +52,6 @@
 
 </details>
 
-<h2 align="center">Contact me</h2>
+<p align="center"><img src="assets/contact-heading-animated.svg" width="300" alt="Contact me" /></p>
 
 <p align="center"><a href="https://samarth-ghorpade-lab.suedemug16.chatgpt.site"><img src="assets/buttons/contact-terminal.svg" alt="Get in touch" /></a></p>
