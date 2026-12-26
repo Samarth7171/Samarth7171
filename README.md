@@ -13,32 +13,27 @@
 
 <h2 align="center">Selected Work</h2>
 
-<table align="center" width="100%">
-<tr>
-<td width="50%" align="center" valign="top"><a href="https://github.com/Samarth7171/Engineering-ai-evaluator"><img src="assets/cards/ai-evaluator-v2.webp" width="344" alt="Engineering AI Evaluator animated demo" /></a></td>
-<td width="50%" align="center" valign="top"><img src="assets/cards/rocket-test.svg" width="100%" alt="Smart Rocket Test System" /></td>
-</tr>
-<tr>
-<td align="center"><img src="assets/buttons/ai-card-name.svg" width="264" alt="AI Evaluator" /><a href="https://github.com/Samarth7171/Engineering-ai-evaluator"><img src="assets/buttons/ai-card-code.svg" width="80" alt="Code" /></a></td>
-<td align="center"><strong>Smart Rocket Test System</strong> &nbsp; · &nbsp; <a href="https://github.com/Samarth7171/Smart-Rocket-Test-System">Code ↗</a></td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top"><img src="assets/cards/x-by-wire.svg" width="100%" alt="X-by-Wire Control Bench" /></td>
-<td width="50%" align="center" valign="top"><img src="assets/cards/drishti.svg" width="100%" alt="Project Drishti" /></td>
-</tr>
-<tr>
-<td align="center"><strong>X-by-Wire Control Bench</strong> &nbsp; · &nbsp; <a href="https://github.com/Samarth7171/xbywire-hil-control-bench">Code ↗</a></td>
-<td align="center"><strong>Project Drishti</strong> &nbsp; · &nbsp; <a href="https://github.com/Samarth7171/Project-Drishti">Code ↗</a></td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top"><img src="assets/cards/naca4412.svg" width="100%" alt="NACA 4412 Airfoil" /></td>
-<td width="50%" align="center" valign="top"><img src="assets/cards/reforestation.svg" width="100%" alt="Reforestation UAV" /></td>
-</tr>
-<tr>
-<td align="center"><strong>NACA 4412 Airfoil</strong></td>
-<td align="center"><strong>Reforestation UAV</strong></td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/Samarth7171/Engineering-ai-evaluator"><img src="assets/cards/ai-evaluator-v2.webp" width="344" alt="AI Evaluator" /></a>
+<a href="https://github.com/Samarth7171/Smart-Rocket-Test-System"><img src="assets/cards/rocket-test.svg" width="344" alt="Rocket Test System" /></a>
+<br/>
+<img src="assets/buttons/ai-card-name.svg" width="264" alt="AI Evaluator" /><a href="https://github.com/Samarth7171/Engineering-ai-evaluator"><img src="assets/buttons/ai-card-code.svg" width="80" alt="Code" /></a>
+<a href="https://github.com/Samarth7171/Smart-Rocket-Test-System"><img src="assets/buttons/nav-rocket-test.svg" width="344" alt="Rocket Test System" /></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Samarth7171/xbywire-hil-control-bench"><img src="assets/cards/x-by-wire.svg" width="344" alt="X-by-Wire" /></a>
+<a href="https://github.com/Samarth7171/Project-Drishti"><img src="assets/cards/drishti.svg" width="344" alt="Project Drishti" /></a>
+<br/>
+<a href="https://github.com/Samarth7171/xbywire-hil-control-bench"><img src="assets/buttons/nav-x-by-wire.svg" width="344" alt="X-by-Wire" /></a>
+<a href="https://github.com/Samarth7171/Project-Drishti"><img src="assets/buttons/nav-drishti.svg" width="344" alt="Project Drishti" /></a>
+</p>
+
+<p align="center">
+<img src="assets/cards/naca4412.svg" width="344" alt="NACA 4412" />
+<img src="assets/cards/reforestation.svg" width="344" alt="Reforestation UAV" />
+<br/>
+</p>
 
 <p align="center"><sub>X-by-Wire repository is currently private. Rocket instrumentation and Project Drishti are in development.</sub></p>
 
