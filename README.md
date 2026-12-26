@@ -18,15 +18,15 @@
 <a href="https://github.com/Samarth7171/Smart-Rocket-Test-System"><img src="assets/cards/rocket-test.svg" width="344" alt="Rocket Test System" /></a>
 <br/>
 <img src="assets/buttons/ai-card-name.svg" width="264" alt="AI Evaluator" /><a href="https://github.com/Samarth7171/Engineering-ai-evaluator"><img src="assets/buttons/code-button-v2.svg" width="80" alt="Code" /></a>
-<a href="https://github.com/Samarth7171/Smart-Rocket-Test-System"><img src="assets/buttons/nav-rocket-test.svg" width="344" alt="Rocket Test System" /></a>
+<img src="assets/buttons/name-rocket-test.svg" width="264" alt="Rocket Test System" /><a href="https://github.com/Samarth7171/Smart-Rocket-Test-System"><img src="assets/buttons/code-button-v2.svg" width="80" alt="Code" /></a>
 </p>
 
 <p align="center">
 <a href="https://github.com/Samarth7171/xbywire-hil-control-bench"><img src="assets/cards/x-by-wire.svg" width="344" alt="X-by-Wire" /></a>
 <a href="https://github.com/Samarth7171/Project-Drishti"><img src="assets/cards/drishti.svg" width="344" alt="Project Drishti" /></a>
 <br/>
-<a href="https://github.com/Samarth7171/xbywire-hil-control-bench"><img src="assets/buttons/nav-x-by-wire.svg" width="344" alt="X-by-Wire" /></a>
-<a href="https://github.com/Samarth7171/Project-Drishti"><img src="assets/buttons/nav-drishti.svg" width="344" alt="Project Drishti" /></a>
+<img src="assets/buttons/name-x-by-wire.svg" width="264" alt="X-by-Wire" /><a href="https://github.com/Samarth7171/xbywire-hil-control-bench"><img src="assets/buttons/code-button-v2.svg" width="80" alt="Code" /></a>
+<img src="assets/buttons/name-drishti.svg" width="264" alt="Project Drishti" /><a href="https://github.com/Samarth7171/Project-Drishti"><img src="assets/buttons/code-button-v2.svg" width="80" alt="Code" /></a>
 </p>
 
 <p align="center">
