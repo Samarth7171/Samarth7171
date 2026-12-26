@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-<img src="assets/cards/x-by-wire.svg" width="48%" alt="X-by-Wire Control Bench" />
+<a href="https://github.com/Samarth7171/xbywire-hil-control-bench"><img src="assets/cards/x-by-wire.svg" width="48%" alt="X-by-Wire Control Bench" /></a>
 <img src="assets/cards/medical-uav.svg" width="48%" alt="Medical UAV Concept" />
 </p>
 
