@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/minimal-hero-mobile.svg" />
-  <img src="assets/minimal-hero.svg" width="100%" alt="Samarth Ghorpade — rotating engineering introduction" />
+  <source media="(max-width: 600px)" srcset="assets/typography-hero-mobile-v4.svg" />
+  <img src="assets/typography-hero-v4.svg" width="100%" alt="Samarth Ghorpade — rotating engineering introduction" />
 </picture>
 
 <p align="center"><a href="https://www.linkedin.com/in/samarth-ghorpade-125887219/">LinkedIn</a> · <a href="https://github.com/Samarth7171?tab=repositories">Repositories</a></p>
