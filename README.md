@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Samarth Ghorpade — Engineering Intelligence. Advancing Autonomy." />
+<img src="assets/aerospace-hero-v2.svg" width="100%" alt="Samarth Ghorpade — Engineering Intelligence. Advancing Autonomy." />
 
 <p align="center"><a href="https://www.linkedin.com/in/samarth-ghorpade-125887219/">LinkedIn</a> · <a href="https://github.com/Samarth7171?tab=repositories">Repositories</a></p>
 
