@@ -32,7 +32,7 @@
 
 <h2 align="center">Toolbox</h2>
 
-<p align="center"><img src="assets/toolbox.svg" width="100%" alt="Animated engineering toolbox" /></p>
+<p align="center"><img src="assets/toolbox-v6.svg" width="100%" alt="Animated engineering toolbox" /></p>
 
 <details>
 <summary>Full toolbox list</summary>
