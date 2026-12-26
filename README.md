@@ -11,7 +11,7 @@
 
 <p align="center">Aerospace Engineering undergraduate at MIT ADT University, Pune.<br/>I build fault-tolerant embedded systems, propulsion test instrumentation and AI-powered engineering tools.</p>
 
-<h2 align="center">Selected Work</h2>
+<p align="center"><img src="assets/selected-work-animated.svg" width="300" alt="Selected Work" /></p>
 
 <p align="center">
 <a href="https://github.com/Samarth7171/Engineering-ai-evaluator"><img src="assets/cards/ai-evaluator-v2.webp" width="344" alt="AI Evaluator" /></a>
