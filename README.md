@@ -18,7 +18,10 @@
 <a href="https://github.com/Samarth7171/Smart-Rocket-Test-System"><img src="assets/cards/rocket-test.svg" width="48%" alt="Smart Rocket Test System" /></a>
 </p>
 
-<table align="center"><tr><td width="50%" align="center"><a href="https://github.com/Samarth7171/xbywire-hil-control-bench"><img src="assets/cards/x-by-wire.svg" width="100%" alt="X-by-Wire Control Bench" /></a></td><td width="50%" align="center"><a href="https://github.com/Samarth7171/Project-Drishti"><img src="https://raw.githubusercontent.com/Samarth7171/Project-Drishti/main/Drishti.jpg" width="100%" alt="Project Drishti prototype" /><br/><strong>Project Drishti</strong><br/><sub>UAV Research · In Development</sub></a></td></tr></table>
+<p align="center">
+<a href="https://github.com/Samarth7171/xbywire-hil-control-bench"><img src="assets/cards/x-by-wire.svg" width="48%" alt="X-by-Wire Control Bench" /></a>
+<a href="https://github.com/Samarth7171/Project-Drishti"><img src="assets/cards/drishti.svg" width="48%" alt="Project Drishti" /></a>
+</p>
 
 <p align="center">
 <img src="assets/cards/naca4412.svg" width="48%" alt="NACA 4412 Airfoil" />
