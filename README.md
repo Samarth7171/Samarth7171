@@ -17,7 +17,7 @@
 <a href="https://github.com/Samarth7171/Engineering-ai-evaluator"><img src="assets/cards/ai-evaluator-v2.webp" width="344" alt="AI Evaluator" /></a>
 <a href="https://github.com/Samarth7171/Smart-Rocket-Test-System"><img src="assets/cards/rocket-test.svg" width="344" alt="Rocket Test System" /></a>
 <br/>
-<img src="assets/buttons/ai-card-name.svg" width="264" alt="AI Evaluator" /><a href="https://github.com/Samarth7171/Engineering-ai-evaluator"><img src="assets/buttons/ai-card-code.svg" width="80" alt="Code" /></a>
+<img src="assets/buttons/ai-card-name.svg" width="264" alt="AI Evaluator" /><a href="https://github.com/Samarth7171/Engineering-ai-evaluator"><img src="assets/buttons/code-button-v2.svg" width="80" alt="Code" /></a>
 <a href="https://github.com/Samarth7171/Smart-Rocket-Test-System"><img src="assets/buttons/nav-rocket-test.svg" width="344" alt="Rocket Test System" /></a>
 </p>
 
