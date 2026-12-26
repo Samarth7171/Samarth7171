@@ -32,28 +32,7 @@
 
 <h2 align="center">Toolbox</h2>
 
-<p align="center">
-<img alt="ESP32" src="https://img.shields.io/badge/ESP32-161B22?style=for-the-badge&amp;logo=espressif&amp;logoColor=E7352C" />
-<img alt="Arduino" src="https://img.shields.io/badge/Arduino-161B22?style=for-the-badge&amp;logo=arduino&amp;logoColor=00979D" />
-<img alt="FreeRTOS" src="https://img.shields.io/badge/FreeRTOS-161B22?style=for-the-badge&amp;logo=freertos&amp;logoColor=87B83E" />
-<img alt="C" src="https://img.shields.io/badge/C-161B22?style=for-the-badge&amp;logo=c&amp;logoColor=A8B9CC" />
-<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-161B22?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=00599C" />
-</p>
-
-<p align="center">
-<img alt="Python" src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&amp;logo=python&amp;logoColor=3776AB" />
-<img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-161B22?style=for-the-badge" />
-<img alt="Git" src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&amp;logo=git&amp;logoColor=F05032" />
-<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-161B22?style=for-the-badge&amp;logo=opencv&amp;logoColor=5C3EE8" />
-<img alt="YOLO" src="https://img.shields.io/badge/YOLO-161B22?style=for-the-badge&amp;logo=ultralytics&amp;logoColor=00FFFF" />
-</p>
-
-<p align="center">
-<img alt="ANSYS Fluent" src="https://img.shields.io/badge/ANSYS%20Fluent-161B22?style=for-the-badge&amp;logo=ansys&amp;logoColor=FFB71B" />
-<img alt="SOLIDWORKS" src="https://img.shields.io/badge/SOLIDWORKS-161B22?style=for-the-badge&amp;logo=dassaultsystemes&amp;logoColor=E2231A" />
-<img alt="CATIA" src="https://img.shields.io/badge/CATIA-161B22?style=for-the-badge" />
-<img alt="KiCad" src="https://img.shields.io/badge/KiCad-161B22?style=for-the-badge&amp;logo=kicad&amp;logoColor=314CB0" />
-</p>
+<p align="center"><img src="assets/toolbox.svg" width="100%" alt="Animated engineering toolbox" /></p>
 
 <details>
 <summary>Full toolbox list</summary>
