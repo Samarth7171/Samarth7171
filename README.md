@@ -56,4 +56,4 @@
 
 <p align="center"><img src="assets/contact-heading-animated.svg" width="300" alt="Contact me" /></p>
 
-<p align="center"><a href="https://samarth-ghorpade-lab.suedemug16.chatgpt.site"><img src="assets/buttons/contact-terminal.svg" alt="Get in touch" /></a></p>
+<p align="center"><a href="https://samarth-ghorpade-lab.suedemug16.chatgpt.site"><img src="assets/buttons/contact-minimal-v2.svg" alt="Get in touch" /></a></p>
