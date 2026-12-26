@@ -9,7 +9,7 @@
 <a href="https://x.com/samarth7171"><img src="assets/buttons/x-follow.svg" width="160" alt="Follow on X" /></a>
 </p>
 
-<p align="center">Aerospace Engineering undergraduate at MIT ADT University, Pune.<br/>I enjoy building intelligent systems where aerospace, embedded hardware and AI meet.</p>
+<p align="center">Aerospace Engineering undergraduate at MIT ADT University, Pune.<br/>I build fault-tolerant embedded systems, propulsion test instrumentation and AI-powered engineering tools.</p>
 
 ## Selected work
 
@@ -27,6 +27,8 @@
 <img src="assets/cards/naca4412.svg" width="48%" alt="NACA 4412 Airfoil" />
 <img src="assets/cards/reforestation.svg" width="48%" alt="Reforestation UAV" />
 </p>
+
+<p align="center"><sub>X-by-Wire repository is currently private. Rocket instrumentation is in development.</sub></p>
 
 ## Engineering toolbox
 
