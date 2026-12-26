@@ -3,9 +3,13 @@
   <img src="assets/typography-hero-v4.svg" width="100%" alt="Samarth Ghorpade — rotating engineering introduction" />
 </picture>
 
-<p align="center"><a href="https://www.linkedin.com/in/samarth-ghorpade-125887219/">LinkedIn</a> · <a href="https://github.com/Samarth7171?tab=repositories">Repositories</a></p>
+<p align="center">
+<a href="https://samarth-ghorpade-lab.suedemug16.chatgpt.site"><img src="assets/buttons/portfolio.svg" width="160" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/samarth-ghorpade-125887219/"><img src="assets/buttons/linkedin.svg" width="160" alt="LinkedIn" /></a>
+<a href="https://github.com/Samarth7171?tab=repositories"><img src="assets/buttons/repositories.svg" width="160" alt="GitHub" /></a>
+</p>
 
-<p align="center">Aerospace engineering undergraduate exploring embedded systems, autonomous UAVs, AI and robotics through hands-on engineering projects.</p>
+<p align="center">Aerospace Engineering undergraduate at MIT ADT University, Pune.<br/>I enjoy building intelligent systems where aerospace, embedded hardware and AI meet.</p>
 
 ## Selected work
 
