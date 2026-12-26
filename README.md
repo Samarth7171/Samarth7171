@@ -30,13 +30,20 @@
 
 <p align="center"><sub>X-by-Wire repository is currently private. Rocket instrumentation and Project Drishti are in development.</sub></p>
 
-## Engineering toolbox
+<h2 align="center">Toolbox</h2>
 
-**Embedded:** `ESP32` `Arduino` `FreeRTOS` `C` `C++`
+<p align="center"><img src="assets/toolbox.svg" width="100%" alt="Animated engineering toolbox" /></p>
 
-**Computing:** `Python` `MATLAB` `Git`
+<details>
+<summary>Full toolbox list</summary>
 
-**Engineering:** `ANSYS Fluent` `SOLIDWORKS` `CATIA`
+**Embedded:** ESP32 · Arduino · FreeRTOS · C · C++
+
+**Computing and vision:** Python · MATLAB · Git · OpenCV · YOLO
+
+**Engineering:** ANSYS Fluent · SOLIDWORKS · CATIA · KiCad
+
+</details>
 
 ## Currently exploring
 
