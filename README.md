@@ -9,12 +9,20 @@
 
 ## Selected work
 
-| Project | Focus |
-| --- | --- |
-| X-by-Wire control bench | Redundant embedded control, FreeRTOS, fault injection |
-| Medical UAV concept | Autonomous medical logistics, UAV design |
-| NACA 4412 airfoil study | CFD and aerodynamic analysis |
-| Drone reforestation mechanism | Mechanical design and seed dispersal |
+<p align="center">
+<a href="https://github.com/Samarth7171/Engineering-ai-evaluator"><img src="assets/cards/ai-evaluator.svg" width="48%" alt="Engineering AI Evaluator" /></a>
+<a href="https://github.com/Samarth7171/Smart-Rocket-Test-System"><img src="assets/cards/rocket-test.svg" width="48%" alt="Smart Rocket Test System" /></a>
+</p>
+
+<p align="center">
+<img src="assets/cards/x-by-wire.svg" width="48%" alt="X-by-Wire Control Bench" />
+<img src="assets/cards/medical-uav.svg" width="48%" alt="Medical UAV Concept" />
+</p>
+
+<p align="center">
+<img src="assets/cards/naca4412.svg" width="48%" alt="NACA 4412 Airfoil" />
+<img src="assets/cards/reforestation.svg" width="48%" alt="Reforestation UAV" />
+</p>
 
 ## Engineering toolbox
 
