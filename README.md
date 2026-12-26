@@ -30,9 +30,11 @@
 </p>
 
 <p align="center">
-<img src="assets/cards/naca4412.svg" width="344" alt="NACA 4412" />
+<a href="https://github.com/Samarth7171/CFD-CAE-Lab"><img src="assets/cards/naca4412-final.webp" width="344" alt="NACA 4412" /></a>
 <img src="assets/cards/reforestation.svg" width="344" alt="Reforestation UAV" />
 <br/>
+<img src="assets/buttons/label-naca-v4.svg" width="264" alt="NACA 4412" /><a href="https://github.com/Samarth7171/CFD-CAE-Lab"><img src="assets/buttons/code-pill-v4.svg" width="80" alt="Code" /></a>
+<img src="assets/cards/reforestation.svg" width="344" height="1" alt="" />
 </p>
 
 <p align="center"><sub>X-by-Wire repository is currently private. Rocket instrumentation and Project Drishti are in development.</sub></p>
