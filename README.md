@@ -1,16 +1,27 @@
-## Hi there 👋
+<img src="assets/hero.svg" width="100%" alt="Samarth Ghorpade — Engineering Intelligence. Advancing Autonomy." />
 
-<!--
-**Samarth7171/Samarth7171** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center"><a href="https://www.linkedin.com/in/samarth-ghorpade-125887219/">LinkedIn</a> · <a href="https://github.com/Samarth7171?tab=repositories">Repositories</a></p>
 
-Here are some ideas to get you started:
+<p align="center">Aerospace engineering undergraduate exploring embedded systems, autonomous UAVs, AI and robotics through hands-on engineering projects.</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+| Project | Focus |
+| --- | --- |
+| X-by-Wire control bench | Redundant embedded control, FreeRTOS, fault injection |
+| Medical UAV concept | Autonomous medical logistics, UAV design |
+| NACA 4412 airfoil study | CFD and aerodynamic analysis |
+| Drone reforestation mechanism | Mechanical design and seed dispersal |
+
+## Engineering toolbox
+
+**Embedded:** `ESP32` `Arduino` `FreeRTOS` `C` `C++`
+
+**Computing:** `Python` `MATLAB` `Git`
+
+**Engineering:** `ANSYS Fluent` `SOLIDWORKS` `CATIA`
+
+## Currently exploring
+
+Flight control, autonomous systems and embedded AI.
+
