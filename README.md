@@ -45,14 +45,6 @@
 
 </details>
 
-## Currently exploring
-
-Flight control, autonomous systems and embedded AI.
-
-<h2 align="center">On GitHub</h2>
-
-<p align="center">Building, learning and experimenting through engineering.<br/><a href="https://github.com/Samarth7171?tab=repositories">Explore my repositories</a></p>
-
 <h2 align="center">Contact me</h2>
 
 <p align="center"><a href="https://samarth-ghorpade-lab.suedemug16.chatgpt.site"><img src="assets/buttons/contact-terminal.svg" alt="Get in touch" /></a></p>
