@@ -37,7 +37,7 @@
 <img src="assets/buttons/label-reforestation-full.svg" width="344" alt="Reforestation UAV" />
 </p>
 
-<p align="center"><sub>X-by-Wire repository is currently private. Rocket instrumentation and Project Drishti are in development.</sub></p>
+<p align="center"><sub>Rocket instrumentation and Project Drishti are in development.</sub></p>
 
 <p align="center"><img src="assets/toolbox-heading-animated.svg" width="300" alt="Toolbox" /></p>
 
