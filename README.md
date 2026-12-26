@@ -23,7 +23,7 @@
 
 <p align="center">
 <a href="https://github.com/Samarth7171/xbywire-hil-control-bench"><img src="assets/cards/hil-full.webp" width="344" alt="X-by-Wire" /></a>
-<a href="https://github.com/Samarth7171/Project-Drishti"><img src="assets/cards/drishti.svg" width="344" alt="Project Drishti" /></a>
+<a href="https://github.com/Samarth7171/Project-Drishti"><img src="assets/cards/drishti-card.webp" width="344" alt="Project Drishti" /></a>
 <br/>
 <img src="assets/buttons/label-xbywire-v4.svg" width="264" alt="X-by-Wire" /><a href="https://github.com/Samarth7171/xbywire-hil-control-bench"><img src="assets/buttons/code-pill-v4.svg" width="80" alt="Code" /></a>
 <img src="assets/buttons/label-drishti-v4.svg" width="264" alt="Project Drishti" /><a href="https://github.com/Samarth7171/Project-Drishti"><img src="assets/buttons/code-pill-v4.svg" width="80" alt="Code" /></a>
