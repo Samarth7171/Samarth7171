@@ -34,7 +34,7 @@
 <img src="assets/cards/reforestation-rounded%20%281%29.webp" width="344" alt="Reforestation UAV" />
 <br/>
 <img src="assets/buttons/label-naca-v4.svg" width="264" alt="NACA 4412" /><a href="https://github.com/Samarth7171/CFD-CAE-Lab"><img src="assets/buttons/code-pill-v4.svg" width="80" alt="Code" /></a>
-<img src="assets/cards/reforestation.svg" width="344" height="1" alt="" />
+<img src="assets/buttons/label-reforestation-full.svg" width="344" alt="Reforestation UAV" />
 </p>
 
 <p align="center"><sub>X-by-Wire repository is currently private. Rocket instrumentation and Project Drishti are in development.</sub></p>
