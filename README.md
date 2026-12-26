@@ -14,9 +14,10 @@
 <h2 align="center">Selected Work</h2>
 
 <p align="center">
-<a href="https://github.com/Samarth7171/Engineering-ai-evaluator"><img src="assets/cards/ai-evaluator.svg" width="48%" alt="Engineering AI Evaluator" /></a>
+<a href="https://github.com/Samarth7171/Engineering-ai-evaluator"><img src="assets/cards/ai-evaluator-card.png" width="48%" alt="Engineering AI Evaluator" /></a>
 <a href="https://github.com/Samarth7171/Smart-Rocket-Test-System"><img src="assets/cards/rocket-test.svg" width="48%" alt="Smart Rocket Test System" /></a>
 </p>
+<p align="center"><a href="https://github.com/Samarth7171/Engineering-ai-evaluator">AI Evaluator · Code</a> &nbsp; | &nbsp; <a href="https://github.com/Samarth7171/Smart-Rocket-Test-System">Rocket Test System · Code</a></p>
 
 <p align="center">
 <a href="https://github.com/Samarth7171/xbywire-hil-control-bench"><img src="assets/cards/x-by-wire.svg" width="48%" alt="X-by-Wire Control Bench" /></a>
