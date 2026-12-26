@@ -15,11 +15,11 @@
 
 <table align="center" width="100%">
 <tr>
-<td width="50%" align="center" valign="top"><img src="assets/cards/ai-evaluator-card.png" width="100%" alt="Engineering AI Evaluator" /></td>
+<td width="50%" align="center" valign="top"><a href="https://github.com/Samarth7171/Engineering-ai-evaluator"><img src="assets/cards/ai-evaluator-v2.webp" width="344" alt="Engineering AI Evaluator animated demo" /></a></td>
 <td width="50%" align="center" valign="top"><img src="assets/cards/rocket-test.svg" width="100%" alt="Smart Rocket Test System" /></td>
 </tr>
 <tr>
-<td align="center"><strong>Engineering AI Evaluator</strong> &nbsp; · &nbsp; <a href="https://github.com/Samarth7171/Engineering-ai-evaluator">Code ↗</a></td>
+<td align="center"><img src="assets/buttons/ai-card-name.svg" width="264" alt="AI Evaluator" /><a href="https://github.com/Samarth7171/Engineering-ai-evaluator"><img src="assets/buttons/ai-card-code.svg" width="80" alt="Code" /></a></td>
 <td align="center"><strong>Smart Rocket Test System</strong> &nbsp; · &nbsp; <a href="https://github.com/Samarth7171/Smart-Rocket-Test-System">Code ↗</a></td>
 </tr>
 <tr>
